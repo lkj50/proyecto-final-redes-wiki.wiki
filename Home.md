@@ -11,7 +11,7 @@
 | Tatiana Mayorga |
 | Valentina Garrido |
 
-![Topología completa](img/EV-01.png)
+![Topología completa](https://raw.githubusercontent.com/lkj50/proyecto-final-redes-wiki/main/img/EV-01.png)
 *EV-01. Topología implementada en Cisco Packet Tracer.*
 
 ## Resumen
